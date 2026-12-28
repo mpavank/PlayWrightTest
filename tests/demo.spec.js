@@ -1,9 +1,7 @@
 import{test,expect} from'@playwright/test'
 
 test('Static Table',async({page})=>{
-
 await page.goto('https://omayo.blogspot.com/')
-
 const   rows=await page.locator('//table//tr');
 const   rowcount=await rows.count();
 console.log('total rows',rowcount);//8
