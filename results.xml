@@ -1,0 +1,50 @@
+<testsuites id="" name="" tests="5" failures="1" skipped="0" errors="0" time="5.910283">
+<testsuite name="demo.spec.js" timestamp="2026-12-22T03:22:10.198Z" hostname="chromium" tests="5" failures="1" skipped="0" time="1.152" errors="0">
+<testcase name="Test1" classname="demo.spec.js" time="0.345">
+<system-out>
+<![CDATA[this is Test 1
+]]>
+</system-out>
+</testcase>
+<testcase name="Test2" classname="demo.spec.js" time="0.195">
+<system-out>
+<![CDATA[this is Test 2
+]]>
+</system-out>
+</testcase>
+<testcase name="Test3" classname="demo.spec.js" time="0.183">
+<properties>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[this is Test 3
+
+[[ATTACHMENT|test-results\demo-Test3-chromium\test-failed-1.png]]
+]]>
+</system-out>
+<failure message="demo.spec.js:9:5 Test3" type="FAILURE">
+<![CDATA[  [chromium] › demo.spec.js:9:5 › Test3 ────────────────────────────────────────────────────────────
+
+    Expected to fail, but passed.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\demo-Test3-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Test4" classname="demo.spec.js" time="0.267">
+<system-out>
+<![CDATA[this is Test 4
+]]>
+</system-out>
+</testcase>
+<testcase name="Test5" classname="demo.spec.js" time="0.162">
+<system-out>
+<![CDATA[this is Test 5
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
