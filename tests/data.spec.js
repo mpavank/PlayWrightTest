@@ -12,7 +12,7 @@ await page.waitForTimeout(5000);
 })
 test('Test3',async({page})=>{
 await page.goto('https://www.facebook.com/')
-await expect(page).toHaveTitle('Facebook');
+await expect(page).toHaveTitle('Facebook – log in or sign up');
 await page.waitForTimeout(5000);
 })
 test('Test4',async({page})=>{
