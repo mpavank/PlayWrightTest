@@ -10,12 +10,8 @@ export default defineConfig({
 
   workers: 3,
 
-  //reporter:'html',
-  //reporter:'list',
-  //reporter:'dot',
-  //reporter:'line',
-
- reporter:[['allure-playwright',{outputFolder:'allure-results'}]],
+  reporter:'html',
+  
   use: {
    // trace:'on',
     //trace:'retain-on-failure'

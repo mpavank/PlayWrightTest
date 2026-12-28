@@ -27,7 +27,7 @@ jobs:
       - name: Install Playwright browsers
         run: npx playwright install --with-deps
 
-      - name: Run Playwright tests
+      - name: Run Playwright tests/data.spec.js
         run: npx playwright test
 
       - name: Upload Playwright report
