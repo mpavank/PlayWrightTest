@@ -11,8 +11,8 @@ await expect(page).toHaveTitle('Google');
 await page.waitForTimeout(5000);
 })
 test('Test3',async({page})=>{
-await page.goto('https://www.facebook.com/')
-await expect(page).toHaveTitle('Facebook – log in or sign up');
+await page.goto('https://www.saucedemo.com/')
+await expect(page).toHaveTitle('Swag Labs');
 await page.waitForTimeout(5000);
 })
 test('Test4',async({page})=>{
